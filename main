@@ -1,0 +1,12 @@
+from src.convert import binary_to_image
+from src.predict import predict_image
+
+# test 1 file
+file_path = "test.exe"
+img_path = "test.png"
+
+binary_to_image(file_path, img_path)
+
+result = predict_image(img_path)
+
+print("Result:", result)
